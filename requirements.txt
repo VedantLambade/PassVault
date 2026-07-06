@@ -1,0 +1,9 @@
+Flask==3.0.0
+flask-cors
+bcrypt==4.2.0
+pymongo==4.10.1
+cryptography==43.0.1
+dnspython
+gunicorn
+azure-identity
+azure-keyvault-secrets
